@@ -38,10 +38,17 @@ class Program
         playlist1.AddMovie(movie2);
         playlist1.DisplayMovies();
 
+        ///creation d une serie
+        Serie serie1 = new Serie();
+        serie1.SeasonCount = 3;
+        serie1.Title = "serie1";
+        serie1.Duration = 5;
+
         /// afficher le titre du film et le nom du réalisateur
         Console.WriteLine($"Film : {movie1.Title}");
         Console.WriteLine($"Réalisateur : {movie1.Director.FirstName} {movie1.Director.LastName}");
         Console.WriteLine($"Studio: {movie1.Studio.Name}");
         Console.WriteLine($"Studio: {movie2.Studio.Name}");
+        Console.WriteLine($"Titre: {serie1.Title}, Duree: {serie1.Duration}, nbr de saison {serie1.SeasonCount}");
     }
 }
