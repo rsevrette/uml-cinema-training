@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("uml-cinema-training")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+30fdb294931f9d7beb70649ea0e5389b00a7a3f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21090732cee60ba4982514b59f545a0de94cc60d")]
 [assembly: System.Reflection.AssemblyProductAttribute("uml-cinema-training")]
 [assembly: System.Reflection.AssemblyTitleAttribute("uml-cinema-training")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
