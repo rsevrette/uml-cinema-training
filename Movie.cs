@@ -30,9 +30,11 @@ class Movie
     public void Display()
     {
         Console.WriteLine($"Title: {Title}, Duration: {Duration} hours");
+
         if (Director != null)
-        {
-            Director.Display();
-        }
+            Console.WriteLine($"Director: {Director.FirstName} {Director.LastName}");
+
+        if (Studio != null)
+            Console.WriteLine($"Studio: {Studio.Name} ({Studio.City})");
     }
 }

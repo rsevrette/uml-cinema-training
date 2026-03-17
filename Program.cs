@@ -50,5 +50,55 @@ class Program
         Console.WriteLine($"Studio: {movie1.Studio.Name}");
         Console.WriteLine($"Studio: {movie2.Studio.Name}");
         Console.WriteLine($"Titre: {serie1.Title}, Duree: {serie1.Duration}, nbr de saison {serie1.SeasonCount}");
+
+        ///exo7
+        Viewer viewer1 = new Viewer();
+        viewer1.FirstName = "Antoine";
+        viewer1.LastName = "Dast";
+        viewer1.Email = "Antoine@gmail.com";
+
+        Studio studio2 = new Studio();
+        studio2.Name = "studio2";
+        studio2.City = "Paris";
+
+        Movie movie3 = new Movie();
+        movie3.Title = "Fast and Furious 3";
+        movie3.Duration = 2.5;
+        movie3.Director = director1;
+        movie3.Studio = studio2;
+
+        Movie movie4 = new Movie();
+        movie4.Title = "Fast and Furious 4";
+        movie4.Duration = 2.0;
+        movie4.Director = director1;
+        movie4.Studio = studio2;
+
+        WatchList Watchlist1 = new WatchList();
+        Watchlist1.Name = "list1";
+        Watchlist1.Viewer = viewer1;
+        Watchlist1.AddMovie(movie3);
+        Watchlist1.AddMovie(movie4);
+
+        Console.WriteLine();
+        Console.WriteLine("EXERCICE 7");
+        Console.WriteLine("=== Viewer ===");
+        Console.WriteLine($"Nom : {viewer1.FirstName} {viewer1.LastName}");
+        Console.WriteLine($"Email : {viewer1.Email}");
+
+        Console.WriteLine("\n=== Studio ===");
+        Console.WriteLine($"Nom : {studio2.Name}");
+        Console.WriteLine($"Ville : {studio2.City}");
+
+        Console.WriteLine("\n=== Films ===");
+        Console.WriteLine($"Titre : {movie3.Title} | Durée : {movie3.Duration}h | Réalisateur : {movie3.Director.firstName} {movie3.Director.lastName} | Studio : {movie3.Studio.Name}");
+        Console.WriteLine($"Titre : {movie4.Title} | Durée : {movie4.Duration}h | Réalisateur : {movie4.Director.firstName} {movie4.Director.lastName} | Studio : {movie4.Studio.Name}");
+
+        Console.WriteLine("\n=== Watchlist ===");
+        Console.WriteLine($"Nom : {Watchlist1.Name}");
+        Console.WriteLine($"Viewer : {Watchlist1.Viewer.FirstName} {Watchlist1.Viewer.LastName}");
+
+        Console.WriteLine("\nFilms dans la watchlist :");
+        Watchlist1.DisplayMovies();
+
     }
 }
